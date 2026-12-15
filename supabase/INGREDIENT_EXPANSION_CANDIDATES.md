@@ -41,8 +41,8 @@ already represented, and matter for the Ingredient Combination Checker
 - [x] Betaine — Betaine — humectant — osmolyte/water-binding compound, often beet-derived, compatible with skin's natural moisturizing factors
 - [x] Sodium PCA — Sodium PCA — humectant — a natural moisturizing factor component, strong water-binding capacity
 - [x] Trehalose — Trehalose — humectant — disaccharide with documented water-retention and stress-protectant properties for skin cells
-- [ ] Propanediol — Propanediol — humectant — 1,3-propanediol, plant-derived humectant/solvent increasingly used in place of propylene glycol
-- [ ] Inulin — Inulin — humectant — plant-derived polysaccharide (often chicory root) with film-forming/humectant properties
+- [x] Propanediol — Propanediol — humectant — 1,3-propanediol, plant-derived humectant/solvent increasingly used in place of propylene glycol
+- [x] Inulin — Inulin — humectant — plant-derived polysaccharide (often chicory root) with film-forming/humectant properties
 - [x] Xylitylglucoside — Xylitylglucoside — humectant — part of the "aquaxyl" moisturizing complex family, supports skin hydration
 - [ ] Glycereth-26 — Glycereth-26 — humectant — polyethylene glycol ether of glycerin, humectant/emulsifier
 - [x] Urea — Urea — humectant — natural moisturizing factor component, also mild keratolytic at higher concentrations
@@ -55,7 +55,7 @@ already represented, and matter for the Ingredient Combination Checker
 ## Exfoliant — AHA / PHA
 
 - [x] Malic Acid — Malic Acid — exfoliant-aha — fruit-derived AHA, often used alongside glycolic/lactic acid in blends
-- [ ] Tartaric Acid — Tartaric Acid — exfoliant-aha — grape-derived AHA
+- [x] Tartaric Acid — Tartaric Acid — exfoliant-aha — grape-derived AHA
 - [x] Citric Acid — Citric Acid — exfoliant-aha — commonly used as both a pH adjuster and mild AHA exfoliant
 - [x] Gluconolactone — Gluconolactone — exfoliant-aha — polyhydroxy acid (PHA), gentler exfoliation profile than classic AHAs, also humectant
 - [x] Lactobionic Acid — Lactobionic Acid — exfoliant-aha — polyhydroxy acid (PHA) with antioxidant and humectant properties
@@ -129,7 +129,7 @@ already represented, and matter for the Ingredient Combination Checker
 - [x] Cocoa Butter — Theobroma Cacao Seed Butter — barrier-lipid — occlusive plant butter, long-used emollient
 - [ ] Mango Butter — Mangifera Indica Seed Butter — barrier-lipid — occlusive plant butter emollient
 - [x] Macadamia Oil — Macadamia Ternifolia Seed Oil — barrier-lipid — palmitoleic-acid-rich emollient oil
-- [ ] Camellia Oil — Camellia Oleifera Seed Oil — barrier-lipid — oleic-acid-rich emollient oil, traditionally used in East Asian skincare
+- [x] Camellia Oil — Camellia Oleifera Seed Oil — barrier-lipid — oleic-acid-rich emollient oil, traditionally used in East Asian skincare
 
 ## Brightening
 
@@ -215,7 +215,13 @@ already represented, and matter for the Ingredient Combination Checker
 
 ---
 
-**Running total added from this list**: 92 / 123 processed (2026-11-03, weekly
+**Running total added from this list**: 96 / 123 processed (2026-12-15, weekly
+pipeline firing 7 processed 4 new — Propanediol, Inulin, Tartaric Acid,
+Camellia Oil — after the firing's demand-queue triage, a 77-row backlog
+accumulated across 5 blocked firings, consumed most of the research budget.
+Mango Butter was retried with a broadened search and again returned zero
+PubMed results — left unprocessed. See `INGREDIENT_CONTENT_STATUS.md` for
+the full batch-log entry. Previously: 92/123 as of 2026-11-03 (weekly
 pipeline firing 6 processed 15 new — Xylitylglucoside, Chlorella Vulgaris
 Extract, Betaine Salicylate, Edelweiss Extract, Retinyl Retinoate, Rambutan
 Extract, Houttuynia Cordata Extract, Palmitoyl Hexapeptide-12, Pentapeptide-18,
