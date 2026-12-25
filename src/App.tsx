@@ -295,8 +295,13 @@ const App = () => (
                 </CurrencyProvider>
               </PodcastPlayerProvider>
             </BrowserRouter>
-            <Analytics />
-            <SpeedInsights />
+            {/* Vercel's own page counters: they only exist on Vercel, so the Cloudflare build leaves them out. */}
+            {import.meta.env.VITE_DEPLOY_TARGET !== "cloudflare" && (
+              <>
+                <Analytics />
+                <SpeedInsights />
+              </>
+            )}
           </TooltipProvider>
           </LazyMotion>
         </QueryClientProvider>

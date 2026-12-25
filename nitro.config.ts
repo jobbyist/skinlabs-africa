@@ -9,4 +9,6 @@ import { defineConfig } from "nitro";
 
 export default defineConfig({
   renderer: false,
+  // Cloudflare is deployed with cloudflare/wrangler.jsonc, never with a settings file that Nitro writes itself.
+  cloudflare: { deployConfig: false },
 });

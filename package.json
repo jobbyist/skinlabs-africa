@@ -9,6 +9,8 @@
     "build": "npm run types:fix && (npm run sitemap || echo 'Sitemap generation failed, continuing build...') && (npm run podcast-rss || echo 'Podcast RSS generation failed, continuing build...') && (npm run search-index:check || echo 'Search index check failed — site search may be missing recent pages, continuing build...') && (npm run compress-images || echo 'Image compression failed, continuing build with uncompressed public/ assets...') && vite build && (npm run prerender || echo 'Prerendering failed, shipping the plain SPA build...') && (npm run build:tanstack-start || echo 'TanStack Start SSR build failed, shipping a static-only deployment...') && npm run assemble-vercel-output",
     "build:dev": "vite build --mode development",
     "build:tanstack-start": "NITRO_PRESET=vercel vite build --config vite.tanstack-start.config.ts",
+    "build:cloudflare": "bash scripts/build-cloudflare.sh",
+    "deploy:cloudflare": "npx wrangler@4 deploy --config cloudflare/wrangler.jsonc",
     "assemble-vercel-output": "bun run scripts/assemble-vercel-output.ts",
     "lint": "eslint . && npm run search-index:check && npm run types:check",
     "types:check": "bun run scripts/check-supabase-types.ts",

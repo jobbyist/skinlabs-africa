@@ -42,6 +42,10 @@ scripts/generated/
 .nitro/
 .vercel/
 .vercel-output-staging/
+# npm run build:cloudflare
+.cloudflare/
+.wrangler/
+.dev.vars
 src/routeTree.gen.ts
 *.tsbuildinfo
 
