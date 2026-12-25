@@ -67,7 +67,7 @@ describe("Cloudflare routing answers like Vercel", () => {
       const res = await get(`${path}?utm_source=x`);
       expect([path, res.status, res.headers.get("location")]).toEqual([
         path,
-        308,
+        rule.permanent ? 308 : 307,
         `${rule.destination.replace(":slug", "some-article")}?utm_source=x`,
       ]);
     }
