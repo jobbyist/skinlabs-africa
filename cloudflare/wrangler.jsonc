@@ -1,0 +1,21 @@
+{
+  // Cloudflare Workers settings for SkinLabs. Used only by `npm run deploy:cloudflare`; Vercel ignores it.
+  // Steps and checks: docs/cloudflare.md.
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "skinlabs",
+  "main": "./worker.ts",
+  "compatibility_date": "2026-07-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "../.cloudflare/public",
+    "html_handling": "drop-trailing-slash",
+    // Everything goes through the site's own routing, as on Vercel. Served directly, a missing build file would be a
+    // 404 that browsers keep for a year.
+    "run_worker_first": true
+  },
+  // Settings entered in the dashboard survive a deploy.
+  "keep_vars": true,
+  "workers_dev": true,
+  "observability": { "enabled": true }
+}
